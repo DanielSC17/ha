@@ -1,1 +1,13 @@
+import numpy as np
 
+# Arrays de exemplo
+array1 = np.array([10,20,30])
+array2 = np.array([5,15,25])
+
+# Diferenca entre arrays
+diferenca = array1 - array2
+print("Diferenca", diferenca)
+
+# Multiplicacao entre arras
+multiplicacao = array1 * array2
+print("multiplicacao:", multiplicacao)
